@@ -1,8 +1,6 @@
-#FNET Overview
-
 FNET is a free, open source, dual TCP/IPv4 and IPv6 Stack (under Apache Version 2.0 license ) for building embedded communication software on 32bit MCUs. 
 
-The project home page is on [SourceForge](http://fnet.sourceforge.net/).
+The FNET project home page is on [SourceForge](http://fnet.sourceforge.net/).
 
 The FNET Stack provides following protocols and services:
 

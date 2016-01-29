@@ -1,6 +1,8 @@
 #FNET Overview
 
-The FNET is a free, open source, dual TCP/IPv4 and IPv6 Stack (under Apache Version 2.0 license ) for building embedded communication software on 32bit MCUs. 
+FNET is a free, open source, dual TCP/IPv4 and IPv6 Stack (under Apache Version 2.0 license ) for building embedded communication software on 32bit MCUs. 
+
+The project home page is on [SourceForge](http://fnet.sourceforge.net/).
 
 The FNET Stack provides following protocols and services:
 
@@ -11,8 +13,8 @@ The FNET Stack provides following protocols and services:
       - MK70FN1M (TWR-K70F120M).
       - MK60FN1M (TWR-K60F120M).
    - ARM Cortex-M3, NXP LPC:
-      - NXP LPC 1788 - (Link to the port 1; Link to the port 2).
-      - NXP LPC 176x - (Link to the port).
+      - NXP LPC 1788 - ([Link to the port 1](https://github.com/EdizonTN/FNET-NXPLPC); [Link to the port 2](https://github.com/mikrozone/ARM-FNET-LPC-1788-SK)).
+      - NXP LPC 176x - ([Link to the port](http://bionicmessage.net/node/8)).
    - ColdFire:
       - Modelo - MCF54418 (TWR-MCF5441x).
       - Kirin3 - MCF52259 (M52259EVB, M52259DEMOKIT, TWR-MCF52259).

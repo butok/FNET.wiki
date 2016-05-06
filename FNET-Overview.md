@@ -7,31 +7,21 @@ The FNET Stack provides following protocols and services:
 - Supported platforms:
    - ARM Cortex-M4, Kinetis:
       - MK64FN1M (FRDM-K64F).
-      - MK60N512 (TWR-K60N512).
-      - MK70FN1M (TWR-K70F120M).
+      - MK60DN512 (TWR-K60D100M).
+      - MK66FN2M (FRDM-K66F).
       - MK60FN1M (TWR-K60F120M).
-   - ARM Cortex-M3, NXP LPC:
-      - NXP LPC 1788 - ([Link to the port 1](https://github.com/EdizonTN/FNET-NXPLPC); [Link to the port 2](https://github.com/mikrozone/ARM-FNET-LPC-1788-SK)).
-      - NXP LPC 176x - ([Link to the port](http://bionicmessage.net/node/8)).
-   - ColdFire:
-      - Modelo - MCF54418 (TWR-MCF5441x).
-      - Kirin3 - MCF52259 (M52259EVB, M52259DEMOKIT, TWR-MCF52259).
-      - Obsolete platforms, available in older FNET releases:
-         - Reindeer - MCF5282 (M5282EVB).
-         - Lasko - MCF51CN128 (TWR-MCF51CN).
-         - Kirin2 - MCF52235 (M52235EVB).
-   - Qorivva Power Architecture:
-      - Fado - MPC5668G (MPC5668GKIT).
+   - Older Platforms:
+      - Lasko - MCF51CN128 (TWR-MCF51CN board)
+      - Reindeer - MCF5282 (M5282EVB board) 
+      - Kirin2 - MCF52235 (M52235EVB board)
+      - Modelo - MCF54418 (TWR-MCF5441x board)
+      - Kirin3 - MCF52259 (M52259EVB, M52259DEMO and TWR-MCF52259 boards)
+      - Fado - MPC5668G (MPC5668GKIT board).
+      - Kinetis MK70FN1M (TWR-K70F120M board)
+      - Kinetis MK60FN1M (TWR-K60F120M board)- Supported Compilers:
 - Supported Compilers:
-  - IAR:
-    - Embedded Workbench for ARM Version 7.2 (MK64FN1M, MK60N512, MK70FN1M, MK60FN1M).
-  - ARM:
-    - Keil uVision Version 4.7 (MK60N512).
-  - Freescale:
-    - Kinetis Design Studio Version 3.0 (MK64FN1).
-    - CodeWarrior Development Studio for Microcontrollers Version 10.6 (MK60N512, MK70FN1M, MK60FN1M, MCF52259, MCF54418).
-    - CodeWarrior for ColdFire Version 7.2.2 (MCF5282, MCF52235, MCF52259).
-    - CodeWarrior Development Studio for MPC55xx/MPC56xx Version 2.10 (MPC5668G).
+	- IAR: Embedded Workbench for ARM, version 7.6
+	- GCC: Kinetis Design Studio, version 3.0
 - Bare-metal TCP/IP stack. No underlying RTOS is required, although it can be used with it.
 - Non-blocking Socket layer API (STREAM, DGRAM, RAW).
 - Core Protocols:

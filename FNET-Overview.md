@@ -52,6 +52,7 @@ The FNET Stack provides following protocols and services:
   - DNS client/resolver.
   - LLMNR server/responder.
   - DHCP/BOOTP IPv4 client.
+  - Auto-IP service.
   - TFTP server and client. Both Read and Write requests are supported.
   - ROM File System.
   - On-chip Flash driver.
